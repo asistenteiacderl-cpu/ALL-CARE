@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Care - Cuidado Profesional de Adultos Mayores</title>
+    <meta name="description" content="All Care conecta a familias con cuidadores de adultos mayores confiables y capacitados. Monitoreo en vivo, cuidadores verificados y tranquilidad garantizada.">
+    <meta name="keywords" content="cuidado adultos mayores, cuidadores a domicilio, monitoreo en vivo, salud comayagua, emprende cite">
+    
+    <!-- Google Fonts: Outfit (Titles) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    
+    <!-- Navigation Bar -->
+    <header class="navbar" id="app-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11h8"/><path d="M12 7v8"/></svg>
+                </span>
+                <span class="logo-text">All <span class="highlight">Care</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="index.html" class="nav-item active" id="link-inicio">Inicio</a>
+                <a href="propuesta.html" class="nav-item" id="link-propuesta">Propuesta</a>
+                <a href="cuidadores.html" class="nav-item" id="link-cuidadores">Encontrar Cuidador</a>
+                <a href="monitoreo.html" class="nav-item" id="link-monitoreo">Monitoreo en Vivo</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-btn" aria-label="Cambiar tema">
+                    <span class="sun-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    </span>
+                    <span class="moon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="registro.html" class="cta-btn primary-btn" id="nav-cta">Solicitar Servicio</a>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir menú">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-navigation-drawer">
+        <div class="drawer-header">
+            <span class="logo-text">All <span class="highlight">Care</span></span>
+            <button class="close-btn" id="drawer-close-btn">&times;</button>
+        </div>
+        <nav class="drawer-menu">
+            <a href="index.html" class="drawer-item active" id="drawer-link-inicio">Inicio</a>
+            <a href="propuesta.html" class="drawer-item" id="drawer-link-propuesta">Propuesta</a>
+            <a href="cuidadores.html" class="drawer-item" id="drawer-link-cuidadores">Encontrar Cuidador</a>
+            <a href="monitoreo.html" class="drawer-item" id="drawer-link-monitoreo">Monitoreo en Vivo</a>
+            <a href="registro.html" class="cta-btn cta-drawer" id="drawer-link-cta">Solicitar Servicio</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="inicio">
+            <div class="hero-bg-gradients">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-cite" id="hero-tagline">
+                        <span class="badge-dot"></span> Proyecto Ganador Emprende CITE Comayagua
+                    </div>
+                    <h1 class="hero-title" id="main-hero-title">
+                        Cuidado profesional con <span class="gradient-text">tranquilidad en tiempo real</span>
+                    </h1>
+                    <p class="hero-description" id="main-hero-desc">
+                        All Care conecta a tu familia con cuidadores certificados para el adulto mayor. Proporcionamos un sistema de monitoreo digital en vivo para que sigas cada detalle del servicio, brindando seguridad y empatía.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="cuidadores.html" class="btn primary-btn large-btn" id="hero-cta-find">Encontrar un Cuidador</a>
+                        <a href="registro.html?rol=cuidador" class="btn secondary-btn large-btn" id="hero-cta-join">Unirse como Cuidador</a>
+                    </div>
+                    <div class="hero-trust-metrics">
+                        <div class="trust-item">
+                            <span class="trust-number">100%</span>
+                            <span class="trust-label">Cuidadores Verificados</span>
+                        </div>
+                        <div class="trust-divider"></div>
+                        <div class="trust-item">
+                            <span class="trust-number">En Vivo</span>
+                            <span class="trust-label">Monitoreo por App</span>
+                        </div>
+                        <div class="trust-divider"></div>
+                        <div class="trust-item">
+                            <span class="trust-number">24/7</span>
+                            <span class="trust-label">Soporte Técnico</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-card">
+                        <img src="hero_care.png" alt="Cuidado profesional de adulto mayor con All Care" class="hero-img" id="hero-image-element">
+                        <div class="floating-badge badge-top-left" id="badge-alert-1">
+                            <span class="pulse-dot"></span>
+                            <div class="badge-info">
+                                <span class="badge-title">Monitoreo Activo</span>
+                                <span class="badge-sub">Sofía Ramos en servicio</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom-right" id="badge-alert-2">
+                            <span class="check-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </span>
+                            <div class="badge-info">
+                                <span class="badge-title">Verificado CITE</span>
+                                <span class="badge-sub">Antecedentes validados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brief Features Section -->
+        <section class="propuesta-section" id="servicios-resumen">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Pilares de Nuestro Servicio</h2>
+                    <p class="section-subtitle">Diseñamos una plataforma integral enfocada en resolver las necesidades más críticas de las familias.</p>
+                </div>
+                
+                <div class="comparison-grid">
+                    <!-- Tech pillar -->
+                    <div class="comparison-card solution-card" id="card-tech-pillar">
+                        <div class="card-header">
+                            <div class="card-icon-circle solution-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                            </div>
+                            <h3>Tecnología de Control</h3>
+                        </div>
+                        <p style="margin-bottom: 20px; font-size: 0.95rem;">
+                            Nuestra plataforma móvil y web permite que los cuidadores reporten hitos clave (alimentación, medicación, estado de ánimo) en tiempo real. Siempre estarás informado.
+                        </p>
+                        <a href="monitoreo.html" class="btn secondary-btn" style="padding: 8px 16px; font-size: 0.85rem;">Probar Simulador &rarr;</a>
+                    </div>
+
+                    <!-- Human pillar -->
+                    <div class="comparison-card solution-card" id="card-human-pillar" style="border-color: var(--color-primary-glow);">
+                        <div class="card-header">
+                            <div class="card-icon-circle" style="background-color: var(--color-primary-glow); color: var(--color-primary);">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <h3>Cuidadores Certificados</h3>
+                        </div>
+                        <p style="margin-bottom: 20px; font-size: 0.95rem;">
+                            No dejamos la seguridad al azar. Validamos minuciosamente los antecedentes, recomendaciones, y habilidades médicas de cada cuidador antes de agregarlo al directorio.
+                        </p>
+                        <a href="cuidadores.html" class="btn primary-btn" style="padding: 8px 16px; font-size: 0.85rem;">Buscar Cuidador &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section style="background-color: var(--bg-primary); border-top: 1px solid var(--border-color); text-align: center; padding: 60px 0;">
+            <div class="container" style="max-width: 700px;">
+                <h3 style="font-size: 1.75rem; margin-bottom: 12px; font-family: var(--font-titles);">¿Listo para dar el paso hacia la tranquilidad?</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 24px;">Agenda una llamada sin compromiso para analizar tu caso particular y sugerirte el mejor plan de cuidado.</p>
+                <a href="registro.html" class="btn primary-btn large-btn">Registrar Solicitud de Cuidado</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer" id="app-footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </span>
+                    <span class="logo-text">All <span class="highlight">Care</span></span>
+                </a>
+                <p class="footer-description">
+                    Cuidado integral y monitoreo digital para personas de la edad de oro. Brindamos tranquilidad, transparencia y seguridad a los hogares de Comayagua.
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces</h4>
+                <a href="index.html">Inicio</a>
+                <a href="propuesta.html">Propuesta</a>
+                <a href="cuidadores.html">Buscar Cuidador</a>
+                <a href="monitoreo.html">Monitoreo en Vivo</a>
+            </div>
+
+            <div class="footer-badges">
+                <h4>Patrocinadores e Iniciativa</h4>
+                <div class="sponsor-logos">
+                    <div class="sponsor-item">
+                        <span>EMPRENDE CITE</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>AECID Honduras</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>Alcaldía de Comayagua</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 All Care. Desarrollado en el programa CITE Comayagua. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>

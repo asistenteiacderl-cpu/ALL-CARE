@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Propuesta - All Care</title>
+    <meta name="description" content="All Care conecta a familias con cuidadores de adultos mayores confiables y capacitados. Monitoreo en vivo, cuidadores verificados y tranquilidad garantizada.">
+    
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    
+    <!-- Navigation Bar -->
+    <header class="navbar" id="app-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11h8"/><path d="M12 7v8"/></svg>
+                </span>
+                <span class="logo-text">All <span class="highlight">Care</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="index.html" class="nav-item" id="link-inicio">Inicio</a>
+                <a href="propuesta.html" class="nav-item active" id="link-propuesta">Propuesta</a>
+                <a href="cuidadores.html" class="nav-item" id="link-cuidadores">Encontrar Cuidador</a>
+                <a href="monitoreo.html" class="nav-item" id="link-monitoreo">Monitoreo en Vivo</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-btn" aria-label="Cambiar tema">
+                    <span class="sun-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    </span>
+                    <span class="moon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="registro.html" class="cta-btn primary-btn" id="nav-cta">Solicitar Servicio</a>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir menú">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-navigation-drawer">
+        <div class="drawer-header">
+            <span class="logo-text">All <span class="highlight">Care</span></span>
+            <button class="close-btn" id="drawer-close-btn">&times;</button>
+        </div>
+        <nav class="drawer-menu">
+            <a href="index.html" class="drawer-item" id="drawer-link-inicio">Inicio</a>
+            <a href="propuesta.html" class="drawer-item active" id="drawer-link-propuesta">Propuesta</a>
+            <a href="cuidadores.html" class="drawer-item" id="drawer-link-cuidadores">Encontrar Cuidador</a>
+            <a href="monitoreo.html" class="drawer-item" id="drawer-link-monitoreo">Monitoreo en Vivo</a>
+            <a href="registro.html" class="cta-btn cta-drawer" id="drawer-link-cta">Solicitar Servicio</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Problem & Solution Section -->
+        <section class="propuesta-section" id="problema-solucion">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title" id="propuesta-section-title">Nuestra Propuesta de Valor</h2>
+                    <p class="section-subtitle">El cuidado informal de adultos mayores en Comayagua presenta retos serios. All Care los resuelve con tecnología y rigurosidad.</p>
+                </div>
+                
+                <div class="comparison-grid">
+                    <!-- The Problem -->
+                    <div class="comparison-card problem-card" id="card-problem">
+                        <div class="card-header">
+                            <div class="card-icon-circle problem-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                            </div>
+                            <h3>El Cuidado Informal</h3>
+                        </div>
+                        <ul class="comparison-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-cross" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                                <span>Falta de información real sobre quién cuida a tu familiar.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-cross" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                                <span>Cero visibilidad de las actividades del adulto mayor durante el día.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-cross" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                                <span>Estrés e incertidumbre para los familiares que trabajan.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-cross" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                                <span>Dificultad para encontrar personal calificado para necesidades especiales.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- The Solution -->
+                    <div class="comparison-card solution-card" id="card-solution">
+                        <div class="card-header">
+                            <div class="card-icon-circle solution-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <h3>La Solución All Care</h3>
+                        </div>
+                        <ul class="comparison-list">
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-check" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Perfiles 100% verificados con historial judicial y referencias validadas.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-check" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Seguimiento y monitoreo de tareas en tiempo real mediante web y móvil.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-check" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Paz mental absoluta gracias a notificaciones de hitos del cuidado.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" class="bullet-check" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Cuidadores especializados clasificados por su tipo de experiencia médica.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Value Proposition Section -->
+        <section style="background-color: var(--bg-primary); border-top: 1px solid var(--border-color);">
+            <div class="container" style="max-width: 900px;">
+                <div class="section-header text-center">
+                    <h2 class="section-title">El Valor de la Transparencia</h2>
+                    <p class="section-subtitle">Cómo el uso inteligente de la tecnología transforma el cuidado domiciliario diario.</p>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 40px; margin-top: 24px;">
+                    <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 32px; border-radius: var(--border-radius-md); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.25rem; color: var(--color-secondary); margin-bottom: 12px; font-family: var(--font-titles);">1. Alianzas Médicas y Farmacéuticas</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                            Para enriquecer el ecosistema, All Care planea establecer convenios con farmacias y clínicas en Comayagua. Esto facilitará referencias médicas seguras, descuentos en recetas para nuestros pacientes y capacitación continua para los cuidadores.
+                        </p>
+                    </div>
+
+                    <div style="background-color: var(--bg-secondary); border: 1px solid var(--border-color); padding: 32px; border-radius: var(--border-radius-md); box-shadow: var(--shadow-sm);">
+                        <h4 style="font-size: 1.25rem; color: var(--color-primary); margin-bottom: 12px; font-family: var(--font-titles);">2. Impacto Social y Empleo Digno</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                            No solo apoyamos a las familias: dignificamos y formalizamos el trabajo del cuidador en Honduras. A través del modelo de suscripción premium, los cuidadores independientes ganan mayor visibilidad, acceden a más clientes y profesionalizan sus servicios mediante nuestra plataforma.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer" id="app-footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </span>
+                    <span class="logo-text">All <span class="highlight">Care</span></span>
+                </a>
+                <p class="footer-description">
+                    Cuidado integral y monitoreo digital para personas de la edad de oro. Brindamos tranquilidad, transparencia y seguridad a los hogares de Comayagua.
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces</h4>
+                <a href="index.html">Inicio</a>
+                <a href="propuesta.html">Propuesta</a>
+                <a href="cuidadores.html">Buscar Cuidador</a>
+                <a href="monitoreo.html">Monitoreo en Vivo</a>
+            </div>
+
+            <div class="footer-badges">
+                <h4>Patrocinadores e Iniciativa</h4>
+                <div class="sponsor-logos">
+                    <div class="sponsor-item">
+                        <span>EMPRENDE CITE</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>AECID Honduras</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>Alcaldía de Comayagua</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 All Care. Desarrollado en el programa CITE Comayagua. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>

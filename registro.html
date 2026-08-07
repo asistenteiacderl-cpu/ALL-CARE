@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro e Inscripción - All Care</title>
+    <meta name="description" content="Inscríbete en All Care. Solicita un cuidador profesional o postula para unirte a nuestra red de cuidadores premium.">
+    
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    
+    <!-- Navigation Bar -->
+    <header class="navbar" id="app-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11h8"/><path d="M12 7v8"/></svg>
+                </span>
+                <span class="logo-text">All <span class="highlight">Care</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="index.html" class="nav-item" id="link-inicio">Inicio</a>
+                <a href="propuesta.html" class="nav-item" id="link-propuesta">Propuesta</a>
+                <a href="cuidadores.html" class="nav-item" id="link-cuidadores">Encontrar Cuidador</a>
+                <a href="monitoreo.html" class="nav-item" id="link-monitoreo">Monitoreo en Vivo</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-btn" aria-label="Cambiar tema">
+                    <span class="sun-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    </span>
+                    <span class="moon-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="registro.html" class="cta-btn primary-btn active" id="nav-cta" style="box-shadow: 0 4px 10px var(--color-primary-glow);">Solicitar Servicio</a>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir menú">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-navigation-drawer">
+        <div class="drawer-header">
+            <span class="logo-text">All <span class="highlight">Care</span></span>
+            <button class="close-btn" id="drawer-close-btn">&times;</button>
+        </div>
+        <nav class="drawer-menu">
+            <a href="index.html" class="drawer-item" id="drawer-link-inicio">Inicio</a>
+            <a href="propuesta.html" class="drawer-item" id="drawer-link-propuesta">Propuesta</a>
+            <a href="cuidadores.html" class="drawer-item" id="drawer-link-cuidadores">Encontrar Cuidador</a>
+            <a href="monitoreo.html" class="drawer-item" id="drawer-link-monitoreo">Monitoreo en Vivo</a>
+            <a href="registro.html" class="cta-btn cta-drawer" id="drawer-link-cta">Solicitar Servicio</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Registration Forms Section -->
+        <section class="forms-section" id="registro">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Comienza Hoy con All Care</h2>
+                    <p class="section-subtitle">Regístrate como familia para encontrar cuidadores, o postula como cuidador profesional.</p>
+                </div>
+
+                <div class="forms-grid">
+                    <!-- Family Registration -->
+                    <div class="form-container-card" id="card-registro-familia">
+                        <h3>Solicitar Cuidador</h3>
+                        <p class="form-intro">Déjanos tus datos para encontrar el cuidador idóneo para tu familiar.</p>
+                        
+                        <form id="family-reg-form" class="interactive-form">
+                            <div class="form-group">
+                                <label for="fam-name">Nombre Completo</label>
+                                <input type="text" id="fam-name" required placeholder="Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="fam-phone">Número de Teléfono</label>
+                                <input type="tel" id="fam-phone" required placeholder="+504 9999-9999">
+                            </div>
+                            <div class="form-group">
+                                <label for="fam-email">Correo Electrónico</label>
+                                <input type="email" id="fam-email" required placeholder="juan@correo.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="fam-condition">Condición / Necesidad Especial</label>
+                                <select id="fam-condition" required>
+                                    <option value="">Selecciona una opción...</option>
+                                    <option value="compania">Solo Compañía y Asistencia</option>
+                                    <option value="movilidad">Problemas de Movilidad</option>
+                                    <option value="alzheimer">Alzheimer o Demencia</option>
+                                    <option value="enfermeria">Cuidado de Enfermería Clínico</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn primary-btn full-btn" id="btn-submit-family">Enviar Solicitud</button>
+                        </form>
+                        <div class="success-message" id="family-success-msg">
+                            <span class="success-icon">✓</span>
+                            <h4>¡Solicitud Recibida!</h4>
+                            <p>Nos comunicaremos contigo en menos de 24 horas para asignarte las opciones de cuidadores.</p>
+                        </div>
+                    </div>
+
+                    <!-- Caregiver Registration -->
+                    <div class="form-container-card" id="registro-cuidador">
+                        <h3>Postular como Cuidador</h3>
+                        <p class="form-intro">Únete a nuestra red, accede a la suscripción premium y encuentra más clientes.</p>
+                        
+                        <form id="caregiver-reg-form" class="interactive-form">
+                            <div class="form-group">
+                                <label for="care-name">Nombre Completo</label>
+                                <input type="text" id="care-name" required placeholder="Sofía Ramos">
+                            </div>
+                            <div class="form-group">
+                                <label for="care-phone">Número de Teléfono</label>
+                                <input type="tel" id="care-phone" required placeholder="+504 8888-8888">
+                            </div>
+                            <div class="form-group">
+                                <label for="care-specialty">Tu Especialidad Principal</label>
+                                <select id="care-specialty" required>
+                                    <option value="">Selecciona tu especialidad...</option>
+                                    <option value="enfermeria">Enfermería General / Auxiliar</option>
+                                    <option value="demencia">Especialista en Alzheimer</option>
+                                    <option value="terapia">Fisioterapeuta / Rehabilitación</option>
+                                    <option value="compania">Acompañante y Cuidado Básico</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="care-cert">¿Cuentas con certificaciones/cursos?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="care-cert" value="si" required> Sí</label>
+                                    <label><input type="radio" name="care-cert" value="no"> No</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn secondary-btn full-btn" id="btn-submit-caregiver">Enviar Postulación</button>
+                        </form>
+                        <div class="success-message" id="caregiver-success-msg">
+                            <span class="success-icon">✓</span>
+                            <h4>¡Postulación Registrada!</h4>
+                            <p>Evaluaremos tu perfil y antecedentes judiciales para autorizar tu ingreso a la plataforma.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer" id="app-footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </span>
+                    <span class="logo-text">All <span class="highlight">Care</span></span>
+                </a>
+                <p class="footer-description">
+                    Cuidado integral y monitoreo digital para personas de la edad de oro. Brindamos tranquilidad, transparencia y seguridad a los hogares de Comayagua.
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces</h4>
+                <a href="index.html">Inicio</a>
+                <a href="propuesta.html">Propuesta</a>
+                <a href="cuidadores.html">Buscar Cuidador</a>
+                <a href="monitoreo.html">Monitoreo en Vivo</a>
+            </div>
+
+            <div class="footer-badges">
+                <h4>Patrocinadores e Iniciativa</h4>
+                <div class="sponsor-logos">
+                    <div class="sponsor-item">
+                        <span>EMPRENDE CITE</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>AECID Honduras</span>
+                    </div>
+                    <div class="sponsor-item">
+                        <span>Alcaldía de Comayagua</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 All Care. Desarrollado en el programa CITE Comayagua. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
